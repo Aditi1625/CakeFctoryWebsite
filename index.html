@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cake Factory | Master Baker Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Cake Factory">
+      <a class="brand" href="#home" aria-label="Cake Factory home">
+        <span class="brand-mark">CF</span>
+        <span>
+          <strong>Cake Factory</strong>
+          <small>Master Baker Studio</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#works">Cake Works</a>
+        <a href="#customise">Customise</a>
+        <a href="#shop">Bakery Shop</a>
+        <a href="#bill">Billing</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Freshly baked orders, playful design station</p>
+          <h1>Cake Factory</h1>
+          <p class="hero-text">
+            Choose the sponge, layer the filling, frost the cake, sprinkle
+            toppings, and watch your custom celebration cake come together like
+            a sweet bakery game.
+          </p>
+          <a class="primary-action" href="#customise">
+            <span>Customise Cake</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="hero-showcase" aria-label="Featured cake">
+          <div class="display-cake hero-cake">
+            <div class="cake-top"></div>
+            <div class="cake-tier tier-one"></div>
+            <div class="cake-filling"></div>
+            <div class="cake-tier tier-two"></div>
+            <div class="cake-stand"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="works-section" id="works">
+        <div class="section-heading">
+          <p class="eyebrow">Baked before, loved already</p>
+          <h2>Signature Cake Works</h2>
+        </div>
+        <div class="works-grid" aria-label="Cake work gallery">
+          <article class="work-card">
+            <div
+              class="work-art berry-bloom"
+              role="img"
+              aria-label="Berry cream floral cake"
+            ></div>
+            <h3>Berry Bloom</h3>
+            <p>Vanilla sponge, strawberry clouds, rose piping.</p>
+          </article>
+          <article class="work-card">
+            <div
+              class="work-art cocoa-crown"
+              role="img"
+              aria-label="Chocolate crown cake"
+            ></div>
+            <h3>Cocoa Crown</h3>
+            <p>Dark chocolate sponge, truffle filling, gold dust.</p>
+          </article>
+          <article class="work-card">
+            <div
+              class="work-art citrus-sun"
+              role="img"
+              aria-label="Citrus sunshine cake"
+            ></div>
+            <h3>Citrus Sun</h3>
+            <p>Lemon sponge, mango curd, candied orange.</p>
+          </article>
+          <article class="work-card">
+            <div
+              class="work-art velvet-party"
+              role="img"
+              aria-label="Red velvet party cake"
+            ></div>
+            <h3>Velvet Party</h3>
+            <p>Red velvet layers, cream cheese frosting, confetti.</p>
+          </article>
+        </div>
+      </section>
+      <section class="customiser-section" id="customise">
+        <div class="section-heading">
+          <p class="eyebrow">Build your cake</p>
+          <h2>Arcade Baking Station</h2>
+        </div>
+
+        <div class="customiser-layout">
+          <aside class="station-panel" aria-label="Cake choices">
+            <div class="station-score">
+              <span>Order Power</span>
+              <strong id="scoreText">Sweet Start</strong>
+            </div>
+
+            <fieldset class="control-group">
+              <legend>Weight</legend>
+              <label class="range-row" for="weight">
+                <span id="weightLabel">1.0 kg</span>
+                <input
+                  type="range"
+                  id="weight"
+                  min="0.5"
+                  max="3"
+                  step="0.5"
+                  value="1"
+                />
+              </label>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Cake Sponge</legend>
+              <div class="choice-grid" id="spongeChoices"></div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Filling</legend>
+              <div class="choice-grid" id="fillingChoices"></div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Frosting</legend>
+              <div class="choice-grid" id="frostingChoices"></div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Toppings</legend>
+              <div class="choice-grid" id="toppingChoices"></div>
+            </fieldset>
+          </aside>
+
+          <section class="game-board" aria-label="Cake preview and pricing">
+            <div class="conveyor">
+              <span class="belt-dot"></span>
+              <span class="belt-dot"></span>
+              <span class="belt-dot"></span>
+              <span class="belt-dot"></span>
+              <span class="belt-dot"></span>
+            </div>
+
+            <div class="oven-window">
+              <div class="steam steam-one"></div>
+              <div class="steam steam-two"></div>
+              <div class="steam steam-three"></div>
+              <div
+                class="cake-preview"
+                id="cakePreview"
+                aria-label="Custom cake preview"
+              >
+                <div class="preview-top" id="previewTop"></div>
+                <div class="drip-row" id="dripRow"></div>
+                <div class="preview-layer top-layer" id="previewLayerTop"></div>
+                <div class="preview-filling" id="previewFilling"></div>
+                <div
+                  class="preview-layer bottom-layer"
+                  id="previewLayerBottom"
+                ></div>
+                <div class="topping-stage" id="toppingStage"></div>
+                <div class="preview-plate"></div>
+              </div>
+            </div>
+
+            <div class="price-board">
+              <div>
+                <span>Cake Total</span>
+                <strong id="cakeTotal">Rs. 0</strong>
+              </div>
+              <button class="secondary-action" id="addCakeBtn" type="button">
+                Add Cake to Bill
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <p class="eyebrow">More bakery treats</p>
+          <h2>Ready-Made Counter</h2>
+        </div>
+        <div
+          class="product-grid"
+          id="productGrid"
+          aria-label="Other bakery products"
+        ></div>
+      </section>
+
+      <section class="billing-section" id="bill">
+        <div class="section-heading">
+          <p class="eyebrow">Final counter</p>
+          <h2>Pricing and Billing</h2>
+        </div>
+        <div class="billing-layout">
+          <form class="billing-form" id="billingForm">
+            <label>
+              Customer Name
+              <input
+                type="text"
+                id="customerName"
+                placeholder="Name for the order"
+              />
+            </label>
+            <label>
+              Celebration Date
+              <input type="date" id="eventDate" />
+            </label>
+            <label>
+              Cake Message
+              <input
+                type="text"
+                id="cakeMessage"
+                maxlength="40"
+                placeholder="Happy Birthday, Aditi!"
+              />
+            </label>
+            <label>
+              Phone
+              <input type="tel" id="customerPhone" placeholder="+91" />
+            </label>
+          </form>
+          <aside class="invoice" aria-live="polite">
+            <div class="invoice-top">
+              <span>Invoice</span>
+              <button class="clear-btn" id="clearBillBtn" type="button">
+                Clear
+              </button>
+            </div>
+            <div class="invoice-lines" id="invoiceLines"></div>
+            <div class="invoice-total">
+              <span>Grand Total</span>
+              <strong id="grandTotal">Rs. 0</strong>
+            </div>
+            <p class="order-note" id="orderNote">
+              Your custom cake and treats will appear here.
+            </p>
+                 <button class="place-order-btn" id="placeOrderBtn" type="button">Place Order</button>
+          <p class="order-confirmation" id="orderConfirmation" role="status"></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Cake Factory - Custom cakes, muffins, chocolates, cookies, cheesecakes,
+        pastries, donuts and croissants.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
